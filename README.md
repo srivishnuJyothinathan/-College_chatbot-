@@ -89,5 +89,3 @@ chatbot_final/
    - *"Do you have hostel facilities?"*
    - *"How are the placements?"*
 
-## Author
-Built by Vigasvel R.
